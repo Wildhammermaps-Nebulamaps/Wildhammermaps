@@ -7,7 +7,7 @@
     "verified": "13",
     "maximum": "13"
   },
-  "manifest": "raw.githubusercontent.com",
+  "manifest": "https://raw.githubusercontent.com/Wildhammermaps-Nebulamaps/Wildhammermaps/refs/heads/main/forest-arena/module.json",
   "download": "https://www.dropbox.com/scl/fi/tg7ov1jqtlcdajwjkyhjd/forest-arena.zip?rlkey=2xvi4be1dsuguz8nfgwh78doh&st=imnjkosq&dl=1",
   "packs": [
     {
