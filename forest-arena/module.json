@@ -3,17 +3,16 @@
   "title": "Forest Arena",
   "version": "1.0.0",
   "compatibility": {
-    "minimum": "12",
-    "verified": "13",
-    "maximum": "13"
+    "minimum": "14",
+    "verified": "14"
   },
-  "manifest": "https://raw.githubusercontent.com/Wildhammermaps-Nebulamaps/Wildhammermaps/refs/heads/main/forest-arena/module.json",
-  "download": "https://www.dropbox.com/scl/fi/tg7ov1jqtlcdajwjkyhjd/forest-arena.zip?rlkey=2xvi4be1dsuguz8nfgwh78doh&st=imnjkosq&dl=1",
+  "manifest": "https://githubusercontent.com",
+  "download": "https://www.dropbox.com/scl/fi/xyjris3o8pth639htf3sj/forest-arena.zip?rlkey=6qy64ie5yp0qezspldq563i7s&st=chkh6vd2&dl=1",
   "packs": [
     {
       "name": "forest-arena",
       "label": "Forest Arena",
-      "path": "packs",
+      "path": "packs/forest-arena",
       "type": "Scene"
     }
   ]
