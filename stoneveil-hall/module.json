@@ -6,13 +6,25 @@
     "minimum": "14",
     "verified": "14"
   },
-  "manifest": "https://raw.githubusercontent.com/Wildhammermaps-Nebulamaps/Wildhammermaps/refs/heads/main/stoneveil-hall/module.json",
+  "authors": [
+    {
+      "name": "Wildhammer Maps",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://githubusercontent.com",
   "download": "https://www.dropbox.com/scl/fi/bovlj6yec41b74q32nnbw/stonevein-hall.zip?rlkey=h622pzm2mek48gpi0r43szx1x&st=usd2n70k&dl=1",
   "packs": [
     {
-      "name": "stonevein-hall",
+      "name": "pack-1",
       "label": "Stonevein Hall",
-      "path": "packs/stonevein-hall",
-      "type": "Scene"
+      "path": "packs/pack-1",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     }
   ]
+}
