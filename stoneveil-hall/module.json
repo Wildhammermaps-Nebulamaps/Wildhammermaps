@@ -1,1 +1,18 @@
-
+{
+  "id": "stonevein-hall",
+  "title": "Stonevein Hall",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "manifest": "https://githubusercontent.com",
+  "download": "YOUR_DROPBOX_DOWNLOAD_LINK_WITH_DL_EQUALS_1",
+  "packs": [
+    {
+      "name": "stonevein-hall",
+      "label": "Stonevein Hall",
+      "path": "packs/stonevein-hall",
+      "type": "Scene"
+    }
+  ]
