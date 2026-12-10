@@ -1,1 +1,30 @@
-
+{
+  "id": "deep-barrow",
+  "title": "Deep Barrow",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Wildhammer Maps",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/Wildhammermaps-Nebulamaps/Wildhammermaps/refs/heads/main/forest-arena/module.json",
+  "download": "https://www.dropbox.com/scl/fi/m47tuyj96tohy4hjfrizi/deep-barrow.zip?rlkey=c9z1tp7m22dbgeaj4hkpsku53&st=k73a3a6i&dl=1",
+  "packs": [
+    {
+      "name": "deepbarrow",
+      "label": "Deep Barrow",
+      "path": "packs/deepbarrow",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ]
+}
