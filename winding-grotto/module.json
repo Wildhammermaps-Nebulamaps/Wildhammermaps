@@ -1,1 +1,30 @@
-
+{
+  "id": "winding-grotto",
+  "title": "Winding Grotto",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Wildhammer Maps",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/Wildhammermaps-Nebulamaps/Wildhammermaps/refs/heads/main/stoneveil-hall/module.json",
+  "download": "https://www.dropbox.com/scl/fi/z45rvmge3mk8dv0qivnju/stonevein-hall.zip.zip?rlkey=fzqazdger5jwowghplcvzri9b&st=fnq3maef&dl=1",
+  "packs": [
+    {
+      "name": "windinggrotto",
+      "label": "Winding Grotto",
+      "path": "packs/windinggrotto",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ]
+}
