@@ -6,14 +6,25 @@
     "minimum": "14",
     "verified": "14"
   },
-  "manifest": "https://raw.githubusercontent.com/Wildhammermaps-Nebulamaps/Wildhammermaps/refs/heads/main/forest-arena/module.json",
-  "download": "https://www.dropbox.com/scl/fi/xyjris3o8pth639htf3sj/forest-arena.zip?rlkey=6qy64ie5yp0qezspldq563i7s&st=chkh6vd2&dl=1",
+  "authors": [
+    {
+      "name": "Wildhammer Maps",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/Wildhammermaps-Nebulamaps/Wildhammermaps/refs/heads/main/stoneveil-hall/module.json",
+  "download": "https://www.dropbox.com/scl/fi/230gnry4blggzdisrhphs/forest-arena.zip.zip?rlkey=8mx1h77ebgh0zer362w7oyu3p&st=43h42n6s&dl=1",
   "packs": [
     {
-      "name": "forest-arena",
+      "name": "forestarena",
       "label": "Forest Arena",
-      "path": "packs/forest-arena",
-      "type": "Scene"
+      "path": "packs/forestarena",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     }
   ]
 }
